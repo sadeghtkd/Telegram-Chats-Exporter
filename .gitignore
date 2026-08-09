@@ -1,0 +1,33 @@
+# Secrets & sessions
+.env
+*.session
+*.session-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Exports & media
+exports/
+media/
+*.json
+*.txt
+!package.json
+!requirements.txt
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
